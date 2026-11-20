@@ -1356,6 +1356,7 @@ PRODUCT_PACKAGES += \
     libauto_focus_stark \
     libbitmlengine \
     libbitmlenginev2 \
+    libcalculator \
     libcamera.xiaomi.catchlog \
     libcamerabuffer \
     libcameraheif \
@@ -1430,6 +1431,8 @@ PRODUCT_PACKAGES += \
     libharbo \
     libharbo_se \
     libhme \
+    libhta_hexagon_runtime_qnn \
+    libhta_hexagon_runtime_snpe \
     libhwliqinterface2 \
     libhwlispcffdump \
     libipebpsstriping \
