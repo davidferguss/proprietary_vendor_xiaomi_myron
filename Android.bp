@@ -20573,6 +20573,7 @@ cc_prebuilt_library_shared {
                 "libm",
                 "libz",
                 "libnativewindow",
+                "libvulkan",
                 "libc",
             ],
         },
