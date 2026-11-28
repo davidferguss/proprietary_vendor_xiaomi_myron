@@ -898,6 +898,14 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/lib64/rsmc_fw.bin:$(TARGET_COPY_OUT_ODM)/lib64/rsmc_fw.bin \
     vendor/xiaomi/myron/proprietary/odm/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_ODM)/vendor/etc/dolby_vision.cfg \
     vendor/xiaomi/myron/proprietary/odm/vendor/persist/display/dolby_vision.cfg:$(TARGET_COPY_OUT_ODM)/vendor/persist/display/dolby_vision.cfg \
+    vendor/xiaomi/myron/proprietary/recovery/root/lib/firmware/Conf_MultipleTest.ini:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/Conf_MultipleTest.ini \
+    vendor/xiaomi/myron/proprietary/recovery/root/lib/firmware/focaltech_ts_fw_myron.bin:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/focaltech_ts_fw_myron.bin \
+    vendor/xiaomi/myron/proprietary/recovery/root/lib/firmware/myron_fts_thp_config.ini:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/myron_fts_thp_config.ini \
+    vendor/xiaomi/myron/proprietary/recovery/root/system/bin/toucheventcheck:$(TARGET_COPY_OUT_RECOVERY)/root/system/bin/toucheventcheck \
+    vendor/xiaomi/myron/proprietary/recovery/root/vendor/odm/lib64/libtouchreport.so:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/odm/lib64/libtouchreport.so \
+    vendor/xiaomi/myron/proprietary/recovery/root/vendor/odm/lib64/libtouchreport_alg.so:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/odm/lib64/libtouchreport_alg.so \
+    vendor/xiaomi/myron/proprietary/recovery/root/vendor/odm/lib64/libtouchreport_hal.so:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/odm/lib64/libtouchreport_hal.so \
+    vendor/xiaomi/myron/proprietary/recovery/root/vendor/odm/lib64/libtouchreport_sensor.so:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/odm/lib64/libtouchreport_sensor.so \
     vendor/xiaomi/myron/proprietary/vendor/etc/audio/sku_canoe/mcs_defs_canoe_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_canoe/mcs_defs_canoe_mtp.xml \
     vendor/xiaomi/myron/proprietary/vendor/etc/audio/sku_canoe/mixer_paths_canoe_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_canoe/mixer_paths_canoe_mtp.xml \
     vendor/xiaomi/myron/proprietary/vendor/etc/camera/cameraopt_perf.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/cameraopt_perf.json \
