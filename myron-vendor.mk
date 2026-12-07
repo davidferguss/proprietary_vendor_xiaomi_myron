@@ -668,6 +668,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/display/qdcm_calib_data_xiaomi_p11u_42_0d_0a_cmd_mode_dsc_dsi_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_xiaomi_p11u_42_0d_0a_cmd_mode_dsc_dsi_panel.json \
     vendor/xiaomi/myron/proprietary/odm/etc/dolby/dax-default-spatializer.xml:$(TARGET_COPY_OUT_ODM)/etc/dolby/dax-default-spatializer.xml \
     vendor/xiaomi/myron/proprietary/odm/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_ODM)/etc/dolby/dax-default.xml \
+    vendor/xiaomi/myron/proprietary/odm/etc/init/dvs-aidl-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/dvs-aidl-service.rc \
     vendor/xiaomi/myron/proprietary/odm/etc/init/nfc2-service-nxp.rc:$(TARGET_COPY_OUT_ODM)/etc/init/nfc2-service-nxp.rc \
     vendor/xiaomi/myron/proprietary/odm/etc/me_config.xml:$(TARGET_COPY_OUT_ODM)/etc/me_config.xml \
     vendor/xiaomi/myron/proprietary/odm/etc/sensors/config/5cm_blue.png:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/5cm_blue.png \
@@ -1580,9 +1581,11 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_libmialgo_tracker_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmlawbpostproc_dsp_skel_so \
     xiaomi-modem-common \
+    dvs-aidl-service.xml \
     nfc2-service-nxp.xml \
     init.kernel.post_boot-memory \
     android.hardware.nqnfc-service.nxp \
+    dvs-aidl-service \
     misensor_camera \
     vendor.qti.camera.provider-service_64 \
     vendor.xiaomi.sensor.citsensorservice.aidl \
