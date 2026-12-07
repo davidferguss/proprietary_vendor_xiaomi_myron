@@ -6,9 +6,9 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),myron)
 
-$(call add-radio-file-sha1-checked,radio/bluetooth.img,8f7b62ded4a57633f93c4b7133eba05553dedfad)
-$(call add-radio-file-sha1-checked,radio/dsp.img,a3fbc21cae3914d0ef3bd304af91d234ea42a263)
-$(call add-radio-file-sha1-checked,radio/modem.img,344edc8992a994cb960e97e9035583a4f2923625)
-$(call add-radio-file-sha1-checked,radio/modemfirmware.img,b17a45e8285fdc170f7e193a368a260c8b766e33)
+$(call add-radio-file-sha1-checked,radio/bluetooth.img,bfa0032b0da5f556e7d6486482b4dc17b7b83438)
+$(call add-radio-file-sha1-checked,radio/dsp.img,fa6917302c660f89c0efdeb9bbfffa788058b444)
+$(call add-radio-file-sha1-checked,radio/modem.img,7c6d3fae2bc4c90b60bd9adba0d3bf805159b0da)
+$(call add-radio-file-sha1-checked,radio/modemfirmware.img,2c1435a0b0a4f72f5d100584f411862119ca1d34)
 
 endif

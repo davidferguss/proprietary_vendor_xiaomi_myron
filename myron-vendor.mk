@@ -871,15 +871,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.ofe.profiledb.default.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.ofe.profiledb.default.bin \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.ofe.profiledb.sm8850.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.ofe.profiledb.sm8850.bin \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.sensormodule.myron_aac_ov50m_ultra_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.myron_aac_ov50m_ultra_i.bin \
-    vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.sensormodule.myron_aac_ovx9500_wide_ii.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.myron_aac_ovx9500_wide_ii.bin \
-    vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.sensormodule.myron_aac_s5kjn5_tele_ii.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.myron_aac_s5kjn5_tele_ii.bin \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.sensormodule.myron_ofilm_ov32d40_front_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.myron_ofilm_ov32d40_front_i.bin \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.sensormodule.myron_semco_s5kjn5_tele_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.myron_semco_s5kjn5_tele_i.bin \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.sensormodule.myron_sunny_ovx9500_wide_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.myron_sunny_ovx9500_wide_i.bin \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.tuned.default.canoe.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.default.canoe.bin \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.tuned.myron_aac_ov50m_ultra_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.myron_aac_ov50m_ultra_i.bin \
-    vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.tuned.myron_aac_ovx9500_wide_ii.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.myron_aac_ovx9500_wide_ii.bin \
-    vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.tuned.myron_aac_s5kjn5_tele_ii.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.myron_aac_s5kjn5_tele_ii.bin \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.tuned.myron_ofilm_ov32d40_front_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.myron_ofilm_ov32d40_front_i.bin \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.tuned.myron_semco_s5kjn5_tele_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.myron_semco_s5kjn5_tele_i.bin \
     vendor/xiaomi/myron/proprietary/odm/lib64/camera/com.qti.tuned.myron_sunny_ovx9500_wide_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.myron_sunny_ovx9500_wide_i.bin \
