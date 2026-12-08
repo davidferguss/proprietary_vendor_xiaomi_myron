@@ -763,7 +763,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/odm/etc/thermal-yuanshen.conf:$(TARGET_COPY_OUT_ODM)/etc/thermal-yuanshen.conf \
     vendor/xiaomi/myron/proprietary/odm/firmware/Conf_MultipleTest.ini:$(TARGET_COPY_OUT_ODM)/firmware/Conf_MultipleTest.ini \
     vendor/xiaomi/myron/proprietary/odm/firmware/fastboot.bin:$(TARGET_COPY_OUT_ODM)/firmware/fastboot.bin \
+    vendor/xiaomi/myron/proprietary/odm/firmware/film_model.tflite:$(TARGET_COPY_OUT_ODM)/firmware/film_model.tflite \
     vendor/xiaomi/myron/proprietary/odm/firmware/focaltech_ts_fw_myron.bin:$(TARGET_COPY_OUT_ODM)/firmware/focaltech_ts_fw_myron.bin \
+    vendor/xiaomi/myron/proprietary/odm/firmware/glove_model.tflite:$(TARGET_COPY_OUT_ODM)/firmware/glove_model.tflite \
     vendor/xiaomi/myron/proprietary/odm/firmware/myron_fts_thp_config.ini:$(TARGET_COPY_OUT_ODM)/firmware/myron_fts_thp_config.ini \
     vendor/xiaomi/myron/proprietary/odm/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_ODM)/firmware/tfa98xx.cnt \
     vendor/xiaomi/myron/proprietary/odm/firmware_oemvm/oemvm/boot/oemvm.elf:$(TARGET_COPY_OUT_ODM)/firmware_oemvm/oemvm/boot/oemvm.elf \
